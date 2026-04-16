@@ -1,0 +1,32 @@
+<!-- Placeholder for deity images -->
+<!-- Add your deity images here:
+
+1. Rename your deity images:
+   - durga.jpg → 01-durga.jpg
+   - shiva.jpg → 02-shiva.jpg
+   - krishna.jpg → 03-krishna.jpg
+   - ganesh.jpg → 04-ganesh.jpg
+   - lakshmi.jpg → 05-lakshmi.jpg
+   - saraswati.jpg → 06-saraswati.jpg
+   - hanuman.jpg → 07-hanuman.jpg
+   - kali.jpg → 08-kali.jpg
+
+2. Place in this folder: /frontend/public/deities/
+
+3. Garbh Grih page will automatically display them!
+
+Image specifications:
+- 800x800px (square)
+- JPG/PNG/WebP format
+- Max 1MB each
+- Good contrast and quality
+
+The Garbh Grih (Inner Sanctum) page features:
+- Grid display of all 8 deities
+- Filter by divine qualities
+- Detailed view for each deity
+- Sacred mantras in Sanskrit
+- Festival information
+- Spiritual significance
+- Responsive design
+-->

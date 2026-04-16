@@ -1,0 +1,21 @@
+<!-- Placeholder index for gallery folder -->
+<!-- Add your temple photos here:
+
+1. Rename your images:
+   - entrance.jpg → 01-entrance.jpg
+   - prayer-hall.jpg → 02-prayer-hall.jpg
+   - etc.
+
+2. Place in this folder: /frontend/public/gallery/
+
+3. Gallery will automatically display them!
+
+Images should be:
+- JPG/PNG/WebP format
+- 1920x1080 size (approx)
+- Max 5MB each
+- Named with numbers for ordering
+
+The frontend gallery page will show all images
+with category filtering and lightbox viewer.
+-->
