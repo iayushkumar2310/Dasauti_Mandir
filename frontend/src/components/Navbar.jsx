@@ -12,10 +12,12 @@ export default function Navbar() {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-2">
-            <div className="w-10 h-10 bg-temple-gold rounded-full flex items-center justify-center">
-              <span className="text-temple-dark font-bold text-xl">🕉️</span>
-            </div>
-            <span className="text-white font-bold text-lg hidden sm:inline">Dasauti Mandir</span>
+            <img 
+              src="/deities/01-shiva.jpeg" 
+              alt="Lord Shiva" 
+              className="w-10 h-10 rounded-full object-cover border-2 border-temple-gold"
+            />
+            <span className="text-white font-bold text-lg hidden sm:inline">दसौती मंदीर</span>
           </Link>
 
           {/* Desktop Menu */}

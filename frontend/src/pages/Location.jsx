@@ -53,16 +53,11 @@ export default function Location() {
               <div>
                 <h3 className="text-2xl font-bold text-temple-dark mb-4">📞 Contact</h3>
                 <p className="text-lg text-gray-700 mb-2">
-                  Coming soon...
+                  <span className="font-bold">Shri Anand Kumar</span><br/>
+                  <a href="tel:+917903396071" className="text-temple-gold font-bold hover:text-temple-saffron">
+                    +91 7903396071
+                  </a>
                 </p>
-                <a 
-                  href="https://facebook.com/DasautiMandir" 
-                  target="_blank" 
-                  rel="noopener noreferrer"
-                  className="text-temple-gold font-bold hover:text-temple-saffron"
-                >
-                  Follow on Facebook →
-                </a>
               </div>
 
               <div>

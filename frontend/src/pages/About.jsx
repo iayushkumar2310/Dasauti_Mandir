@@ -4,7 +4,7 @@ export default function About() {
       {/* Header */}
       <section className="bg-gradient-to-r from-temple-dark to-temple-saffron text-white py-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="text-5xl font-bold mb-4">About Dasauti Mandir</h1>
+          <h1 className="text-5xl font-bold mb-4">About दसौती मंदीर</h1>
           <p className="text-xl opacity-90">Discover our history, mission, and values</p>
         </div>
       </section>
@@ -16,7 +16,7 @@ export default function About() {
             <div>
               <h2 className="text-4xl font-bold text-temple-dark mb-6">Our History</h2>
               <p className="text-gray-700 mb-4 text-lg leading-relaxed">
-                Dasauti Mandir is a historic Hindu temple located in Amba, Bihar, built by the visionary Shrisav. Originally engaged in the yarn business, Shrisav expanded his ventures into the textile industry and became a renowned figure of his time.
+                दसौती मंदीर is a historic Hindu temple located in Amba, Bihar, built by the visionary Shrisav. Originally engaged in the yarn business, Shrisav expanded his ventures into the textile industry and became a renowned figure of his time.
               </p>
               <p className="text-gray-700 mb-4 text-lg leading-relaxed">
                 The temple stands as a testament to Shrisav's devotion and his commitment to spiritual welfare. This sacred place has been serving as a center for religious practices, community gatherings, and spiritual awakening for generations.

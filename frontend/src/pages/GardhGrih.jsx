@@ -32,7 +32,7 @@ export default function GardhGrih() {
             <h1 className="text-6xl font-bold mb-2">Garbh Grih</h1>
             <h2 className="text-2xl opacity-90 mb-4">गर्भ गृह - Inner Sanctum</h2>
             <p className="text-xl opacity-90 max-w-2xl mx-auto">
-              Welcome to the sacred inner chamber of Dasauti Mandir. Here dwell the divine deities whose blessings 
+              Welcome to the sacred inner chamber of दसौती मंदीर. Here dwell the divine deities whose blessings
               illuminate the lives of countless devotees. Each god and goddess represents different aspects of the 
               supreme divine consciousness.
             </p>
@@ -223,6 +223,24 @@ export default function GardhGrih() {
                 ))}
               </tbody>
             </table>
+          </div>
+        </div>
+      </section>
+
+      {/* Get in Touch Section */}
+      <section className="py-16 bg-gradient-to-r from-temple-dark to-temple-saffron">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h2 className="text-3xl font-bold text-white mb-6">Learn More About Our Deities</h2>
+          <p className="text-white opacity-90 mb-8">Want to know more about our temple and its divine inhabitants? Contact us for guidance and spiritual counseling.</p>
+          
+          <div className="bg-white p-8 rounded-lg shadow-lg inline-block">
+            <p className="text-lg font-semibold text-temple-dark mb-4">📞 Contact Shri Anand Kumar</p>
+            <a
+              href="tel:+917903396071"
+              className="inline-block bg-temple-gold text-temple-dark px-8 py-3 rounded-lg font-bold hover:bg-temple-saffron transition transform hover:scale-105"
+            >
+              +91 7903396071
+            </a>
           </div>
         </div>
       </section>

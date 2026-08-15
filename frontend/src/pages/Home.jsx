@@ -5,19 +5,32 @@ export default function Home() {
     <div className="bg-white">
       {/* Hero Section */}
       <section className="relative h-screen flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-r from-temple-dark via-temple-saffron to-temple-gold opacity-90"></div>
-        
+        <div className="absolute inset-0">
+          <img
+            src="/deities/01-shiva.jpeg"
+            alt="Lord Shiva"
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/45 to-temple-dark/80"></div>
+        </div>
+
         <div className="relative text-center text-white px-4 z-10">
-          <div className="text-6xl md:text-8xl mb-6">🕉️</div>
-          <h1 className="text-5xl md:text-7xl font-bold mb-4">Dasauti Mandir</h1>
-          <p className="text-xl md:text-2xl mb-8 opacity-90">दसौटी मंदिर - A Sacred Place of Devotion</p>
+          <div className="mb-6 flex justify-center">
+            <img
+              src="/deities/07-shiva11.jpeg"
+              alt="Shiva blessing"
+              className="w-28 h-28 md:w-36 md:h-36 rounded-full object-cover border-4 border-white/70 shadow-2xl"
+            />
+          </div>
+          <h1 className="text-5xl md:text-7xl font-bold mb-4">दसौती मंदीर</h1>
+          <p className="text-xl md:text-2xl mb-8 opacity-90">दसौती मंदीर - A Sacred Place of Devotion</p>
           <p className="text-lg md:text-xl mb-10 max-w-2xl mx-auto">
-            Welcome to Dasauti Mandir, a historic Hindu temple nestled in the heart of Bihar, dedicated to spirituality, community service, and divine blessings.
+            Welcome to दसौती मंदीर, a historic Hindu temple nestled in the heart of Bihar, dedicated to spirituality, community service, and divine blessings.
           </p>
-          
+
           <div className="flex flex-col md:flex-row gap-4 justify-center mb-8">
-            <Link to="/donate" className="bg-white text-temple-dark px-8 py-4 rounded-lg font-bold text-lg hover:bg-temple-gold transition transform hover:scale-105">
-              🙏 Make a Donation
+            <Link to="/gallery" className="bg-white text-temple-dark px-8 py-4 rounded-lg font-bold text-lg hover:bg-temple-gold transition transform hover:scale-105">
+              Explore Gallery
             </Link>
             <Link to="/about" className="bg-temple-dark border-2 border-white text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white hover:text-temple-dark transition">
               Learn More
@@ -38,7 +51,7 @@ export default function Home() {
       {/* Features Section */}
       <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-4xl font-bold text-center mb-12 text-temple-dark">Why Visit Dasauti Mandir?</h2>
+          <h2 className="text-4xl font-bold text-center mb-12 text-temple-dark">Why Visit दसौती मंदीर?</h2>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {/* Card 1 */}
@@ -98,11 +111,11 @@ export default function Home() {
       {/* CTA Section */}
       <section className="py-16 bg-gradient-to-r from-temple-saffron to-temple-gold">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="text-4xl font-bold text-white mb-6">Join Our Community</h2>
-          <p className="text-xl text-white mb-8">Support the temple's mission through donations and active participation</p>
+          <h2 className="text-4xl font-bold text-white mb-6">Experience the Divine Presence</h2>
+          <p className="text-xl text-white mb-8">Visit the temple, explore the sacred atmosphere, and connect with the blessings of Lord Shiva.</p>
           <div className="flex flex-col md:flex-row gap-4 justify-center">
-            <Link to="/donate" className="bg-white text-temple-dark px-8 py-3 rounded-lg font-bold hover:bg-gray-100 transition">
-              Donate Now
+            <Link to="/gallery" className="bg-white text-temple-dark px-8 py-3 rounded-lg font-bold hover:bg-gray-100 transition">
+              View Gallery
             </Link>
             <Link to="/contact" className="bg-temple-dark text-white px-8 py-3 rounded-lg font-bold hover:bg-black transition">
               Contact Us

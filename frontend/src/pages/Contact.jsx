@@ -82,22 +82,18 @@ export default function Contact() {
                   </div>
                 </div>
 
-                {/* Social Media */}
+                {/* Phone */}
                 <div className="flex items-start space-x-4">
-                  <span className="text-3xl">📱</span>
+                  <span className="text-3xl">📞</span>
                   <div>
-                    <h3 className="font-bold text-temple-dark text-lg mb-2">Follow Us</h3>
-                    <div className="space-y-2">
-                      <a
-                        href="https://facebook.com/DasautiMandir"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="block text-temple-gold hover:text-temple-saffron font-semibold"
-                      >
-                        Facebook →
-                      </a>
-                      <p className="text-gray-600 text-sm">Stay updated with our latest events and announcements</p>
-                    </div>
+                    <h3 className="font-bold text-temple-dark text-lg mb-2">Phone</h3>
+                    <p className="text-gray-700 font-semibold mb-1">Shri Anand Kumar</p>
+                    <a
+                      href="tel:+917903396071"
+                      className="block text-temple-gold hover:text-temple-saffron font-semibold"
+                    >
+                      +91 7903396071
+                    </a>
                   </div>
                 </div>
               </div>
@@ -203,7 +199,7 @@ export default function Contact() {
           <div className="space-y-6">
             <details className="bg-white p-6 rounded-lg shadow-lg cursor-pointer">
               <summary className="font-bold text-temple-dark text-lg">What are your visiting hours?</summary>
-              <p className="text-gray-700 mt-3">Dasauti Mandir is open 24 hours, 7 days a week. Visitors are welcome at any time for prayers and spiritual activities.</p>
+              <p className="text-gray-700 mt-3">दसौती मंदीर is open 24 hours, 7 days a week. Visitors are welcome at any time for prayers and spiritual activities.</p>
             </details>
 
             <details className="bg-white p-6 rounded-lg shadow-lg cursor-pointer">

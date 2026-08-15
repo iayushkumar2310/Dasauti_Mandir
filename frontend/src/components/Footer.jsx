@@ -7,7 +7,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
           {/* About */}
           <div>
-            <h3 className="text-temple-gold font-bold text-lg mb-4">Dasauti Mandir</h3>
+            <h3 className="text-temple-gold font-bold text-lg mb-4">दसौती मंदीर</h3>
             <p className="text-gray-400 text-sm">
               A sacred Hindu temple in Bihar, dedicated to providing spiritual solace and community service.
             </p>
@@ -39,14 +39,11 @@ export default function Footer() {
           <div>
             <h3 className="text-temple-gold font-bold text-lg mb-4">Follow Us</h3>
             <div className="flex space-x-4">
-              <a href="https://facebook.com/DasautiMandir" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-temple-gold transition">
+              <a href="https://www.facebook.com/DasautiMandir" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-temple-gold transition">
                 <span className="text-2xl">f</span>
               </a>
-              <a href="#" className="text-gray-400 hover:text-temple-gold transition">
+              <a href="https://www.instagram.com/dasautiwalebholenath?igsh=MTA5Zml4dHI2OXNkOA==&igsi=MTA5Zml4dHI2OXNkOA==" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-temple-gold transition">
                 <span className="text-2xl">📷</span>
-              </a>
-              <a href="#" className="text-gray-400 hover:text-temple-gold transition">
-                <span className="text-2xl">𝕏</span>
               </a>
             </div>
           </div>
@@ -55,7 +52,7 @@ export default function Footer() {
         <hr className="border-gray-700 my-8" />
 
         <div className="text-center text-gray-400 text-sm">
-          <p>&copy; 2026 Dasauti Mandir. All rights reserved. 🙏</p>
+          <p>&copy; 2026 दसौती मंदीर. All rights reserved. 🙏</p>
         </div>
       </div>
     </footer>

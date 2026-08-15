@@ -29,7 +29,7 @@ export default function Gallery() {
       <section className="bg-gradient-to-r from-temple-dark to-temple-saffron text-white py-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <h1 className="text-5xl font-bold mb-4">Temple Gallery</h1>
-          <p className="text-xl opacity-90">Explore the sacred beauty of Dasauti Mandir</p>
+          <p className="text-xl opacity-90">Explore the sacred beauty of दसौती मंदीर</p>
         </div>
       </section>
 
@@ -169,7 +169,7 @@ export default function Gallery() {
       <section className="py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-bold text-temple-dark mb-6">Share Your Moments</h2>
-          <p className="text-gray-600 mb-8">Captured a special moment at Dasauti Mandir? Share your photos with our community and inspire others!</p>
+          <p className="text-gray-600 mb-8">Captured a special moment at दसौती मंदीर? Share your photos with our community and inspire others!</p>
           <button className="bg-temple-gold text-temple-dark px-8 py-3 rounded-lg font-bold hover:bg-temple-saffron transition transform hover:scale-105">
             📸 Upload Your Photo
           </button>
@@ -196,6 +196,24 @@ export default function Gallery() {
               <div className="text-4xl font-bold mb-2">🌟</div>
               <p>Community</p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Get in Touch Section */}
+      <section className="py-16 bg-gray-50">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h2 className="text-3xl font-bold text-temple-dark mb-6">Get in Touch</h2>
+          <p className="text-gray-600 mb-8">Have questions about our gallery or want to contribute? Reach out to us!</p>
+          
+          <div className="bg-white p-8 rounded-lg shadow-lg inline-block">
+            <p className="text-lg font-semibold text-temple-dark mb-4">📞 Contact Shri Anand Kumar</p>
+            <a
+              href="tel:+917903396071"
+              className="inline-block bg-temple-gold text-temple-dark px-8 py-3 rounded-lg font-bold hover:bg-temple-saffron transition transform hover:scale-105"
+            >
+              +91 7903396071
+            </a>
           </div>
         </div>
       </section>

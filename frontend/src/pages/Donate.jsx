@@ -26,7 +26,7 @@ export default function Donate() {
       {/* Header */}
       <section className="bg-gradient-to-r from-temple-dark to-temple-saffron text-white py-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="text-5xl font-bold mb-4">Support Dasauti Mandir</h1>
+          <h1 className="text-5xl font-bold mb-4">Support दसौती मंदीर</h1>
           <p className="text-xl opacity-90">Your donations help us serve the community better</p>
         </div>
       </section>
@@ -197,7 +197,7 @@ export default function Donate() {
             <div className="bg-white p-6 rounded-lg shadow-lg">
               <div className="text-yellow-500 mb-3">⭐⭐⭐⭐⭐</div>
               <p className="text-gray-700 mb-4 italic">
-                "Supporting Dasauti Mandir has been a fulfilling spiritual experience. Highly recommend!"
+                "Supporting दसौती मंदीर has been a fulfilling spiritual experience. Highly recommend!"
               </p>
               <p className="font-bold text-temple-dark">- Rajesh Kumar</p>
             </div>
@@ -213,10 +213,28 @@ export default function Donate() {
             <div className="bg-white p-6 rounded-lg shadow-lg">
               <div className="text-yellow-500 mb-3">⭐⭐⭐⭐⭐</div>
               <p className="text-gray-700 mb-4 italic">
-                "My donations have made a real difference in the community. Thank you Dasauti Mandir!"
+                "My donations have made a real difference in the community. Thank you दसौती मंदीर!"
               </p>
               <p className="font-bold text-temple-dark">- Amit Sharma</p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Get in Touch Section */}
+      <section className="py-16">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <h2 className="text-3xl font-bold text-temple-dark mb-6">Need Assistance?</h2>
+          <p className="text-gray-600 mb-8">If you have any questions about donations or need more information, please contact us.</p>
+          
+          <div className="bg-gradient-to-r from-temple-dark to-temple-saffron text-white p-8 rounded-lg shadow-lg inline-block">
+            <p className="text-lg font-semibold mb-4">📞 Contact Shri Anand Kumar</p>
+            <a
+              href="tel:+917903396071"
+              className="inline-block bg-white text-temple-dark px-8 py-3 rounded-lg font-bold hover:bg-temple-gold transition transform hover:scale-105"
+            >
+              +91 7903396071
+            </a>
           </div>
         </div>
       </section>

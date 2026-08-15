@@ -1,0 +1,52 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1B1C1D"/>
+      <stop offset="0.5" stop-color="#3B1E16"/>
+      <stop offset="1" stop-color="#B77A1E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(800 300) rotate(90) scale(500 700)">
+      <stop stop-color="#F7D77B" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#F7D77B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pillar" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#7B3F2B"/>
+      <stop offset="1" stop-color="#21140E"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <ellipse cx="820" cy="320" rx="700" ry="420" fill="url(#glow)"/>
+
+  <g opacity="0.22">
+    <circle cx="180" cy="150" r="110" fill="#F7D77B"/>
+    <circle cx="1420" cy="180" r="120" fill="#F7D77B"/>
+    <circle cx="1260" cy="710" r="140" fill="#F7D77B"/>
+  </g>
+
+  <g>
+    <path d="M770 180C728 212 705 271 705 335V618C705 666 738 703 785 703H815C862 703 895 666 895 618V335C895 272 872 212 830 180H770Z" fill="url(#pillar)"/>
+    <path d="M745 180H855L890 250H710L745 180Z" fill="#C88D4F"/>
+    <path d="M785 120L820 70L855 120H785Z" fill="#E8C66F"/>
+    <path d="M570 140C612 85 708 86 755 140V170H570V140Z" fill="#6D2B1D" opacity="0.85"/>
+    <path d="M845 140C887 85 983 86 1030 140V170H845V140Z" fill="#6D2B1D" opacity="0.85"/>
+    <path d="M750 170C708 225 684 288 684 353V621H916V353C916 288 891 225 850 170H750Z" fill="#171311" opacity="0.8"/>
+    <path d="M770 245H830V616H770V245Z" fill="#C88D4F"/>
+    <path d="M740 255H855V320H740V255Z" fill="#E9C369"/>
+    <path d="M780 320H820V620H780V320Z" fill="#BC7A2B"/>
+    <path d="M800 220C772 220 750 198 750 170C750 150 763 134 782 128L800 92L818 128C837 134 850 150 850 170C850 198 828 220 800 220Z" fill="#F1D778"/>
+    <path d="M800 130L820 180H780L800 130Z" fill="#F1D778"/>
+    <path d="M692 350L800 180L908 350H692Z" fill="#DEC36A" opacity="0.75"/>
+    <path d="M668 394H932L960 468H640L668 394Z" fill="#F9E7A5" opacity="0.8"/>
+    <path d="M680 468H920V592H680V468Z" fill="#B0752E"/>
+  </g>
+
+  <g fill="#F7D77B" opacity="0.8">
+    <circle cx="230" cy="240" r="5"/>
+    <circle cx="1270" cy="260" r="4"/>
+    <circle cx="350" cy="620" r="5"/>
+    <circle cx="1190" cy="640" r="5"/>
+    <circle cx="600" cy="120" r="4"/>
+    <circle cx="1030" cy="140" r="4"/>
+  </g>
+</svg>
